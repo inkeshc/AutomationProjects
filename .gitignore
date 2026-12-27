@@ -1,0 +1,25 @@
+# Java
+*.class
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+*.properties.local
+
+# OS
+.DS_Store
