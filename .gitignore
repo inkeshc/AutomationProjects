@@ -23,3 +23,8 @@ target/
 
 # OS
 .DS_Store
+
+
+# Generated build and test reports
+Appium/target/
+Appium/test-output/
